@@ -56,6 +56,4 @@ PhishGuard uses heuristic checks to identify potentially suspicious URL characte
 - `.gitignore` — excludes local environment and report files
 ## Screenshot
 
-![PhishGuard dashboard](## Screenshot
-
 ![PhishGuard dashboard](phishguard-screenshot.png)
