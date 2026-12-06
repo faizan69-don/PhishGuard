@@ -54,3 +54,8 @@ PhishGuard uses heuristic checks to identify potentially suspicious URL characte
 - `url_analyzer.py` — URL analysis logic
 - `test_url_analyzer.py` — automated tests
 - `.gitignore` — excludes local environment and report files
+## Screenshot
+
+![PhishGuard dashboard](## Screenshot
+
+![PhishGuard dashboard](phishguard-screenshot.png))
