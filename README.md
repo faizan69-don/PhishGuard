@@ -58,4 +58,4 @@ PhishGuard uses heuristic checks to identify potentially suspicious URL characte
 
 ![PhishGuard dashboard](## Screenshot
 
-![PhishGuard dashboard](phishguard-screenshot.png))
+![PhishGuard dashboard](phishguard-screenshot.png)
