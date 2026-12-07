@@ -34,7 +34,7 @@ PhishGuard is a Python-based cybersecurity project that analyzes URLs for common
 
 4. Install the required packages:
    ```powershell
-   pip install streamlit pandas tldextract
+   pip install -r requirements.txt
    ```
 
 5. Start the application:
